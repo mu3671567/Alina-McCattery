@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alina MC Cattery – Premium Maine Coon Cats</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h2><span class="paw">🐱</span> Alina MC Cattery</h2>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cats">Our Cats</a></li>
+        <li><a href="#adoption">Adoption</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <button id="mobileToggle" class="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 class="title">Premium <span class="highlight">Maine Coon</span> Cats</h1>
+      <p class="subtitle">Discover the majesty and gentle nature of our champion bloodline Maine Coons</p>
+      <div class="cta-group">
+        <button class="btn primary" onclick="scrollToSection('cats')">Meet Our Cats</button>
+        <button class="btn ghost" onclick="scrollToSection('about')">Why Choose Us?</button>
+      </div>
+    </div>
+    <!-- Floating paws -->
+    <div class="paws" aria-hidden="true">
+      <span>🐾</span><span>🐾</span><span>🐾</span><span>🐾</span><span>🐾</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container section alt">
+    <h2 class="section-title">About Alina MC Cattery</h2>
+    <div class="about-content">
+      <p>Welcome to Alina MC Cattery, where we specialize in breeding exceptional Maine Coon cats with champion bloodlines. Our cats are raised with love, care, and the highest standards of health and temperament.</p>
+      <div class="features">
+        <!-- <div class="feature reveal">
+          <div class="icon">🩺</div>
+          <h3>Health Guaranteed</h3>
+          <p>All our cats come with health certificates and genetic testing</p>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">❤️</div>
+          <h3>Raised with Love</h3>
+          <p>Family-raised in a loving home environment</p>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">🏆</div>
+          <h3>Champion Bloodlines</h3>
+          <p>Premium genetics from award-winning lines</p>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+    <section id="shop" class="container section">
+    <h2 class="section-title">Featured Cats</h2>
+    <div id="grid" class="grid">
+      <!-- Cards are injected by JS from the product list below if JS enabled; 
+           also include basic HTML for no-JS fallback -->
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1161703245/photo/maine-coon-cat.jpg?s=612x612&w=0&k=20&c=kY3eLAUjAUYkVyNqQXsmX3i8QcmmfZ5hmnzWKpYfPro=" alt="British Shorthair cat sitting on a couch" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Legenda</h3>
+          <p class="muted">Calm • Affectionate • Plush coat</p>
+          <div class="price-row">
+            <span class="price">$700</span>
+            <button class="btn add" data-id="bsh-700">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1056321814/photo/portrait-of-maine-coon-in-front-of-black-background.jpg?s=612x612&w=0&k=20&c=hFk_Y-OLiXo79zRcjDK7D_Si3olz1ig40rlt_RDWhqI=" alt="Ragdoll cat lounging by the window" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Octavia</h3>
+          <p class="muted">Gentle • Blue eyes • Family friendly</p>
+          <div class="price-row">
+            <span class="price">$850</span>
+            <button class="btn add" data-id="rag-850">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1218400971/photo/maine-coon-cat-looking-at-the-sky.jpg?s=612x612&w=0&k=20&c=iFnse60-_bqDXY2iot8OH42f61zvskBbJehjsJVJZrg=" alt="Maine Coon cat looking majestic" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Elara</h3>
+          <p class="muted">Playful • Big floof • Intelligent</p>
+          <div class="price-row">
+            <span class="price">$950</span>
+            <button class="btn add" data-id="mco-950">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1142056522/photo/white-maine-coon-cat-seats-on-grass.jpg?s=612x612&w=0&k=20&c=YrPO_tTyUSiHfNIz7-JrojNQ2QIcndRVEJe3EEsZcyA=" alt="Scottish Fold kitten with folded ears" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Lulu</h3>
+          <p class="muted">Curious • Folded ears • Sweet</p>
+          <div class="price-row">
+            <span class="price">$880</span>
+            <button class="btn add" data-id="scf-880">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Cats -->
+  <section id="cats" class="container section">
+    <h2 class="section-title">Our Magnificent Maine Coons</h2>
+    <div class="filter-buttons">
+      <!-- <button class="filter-btn active" data-filter="all">All</button> -->
+      <button class="filter-btn" data-filter="adult">Adults</button>
+      <button class="filter-btn" data-filter="kitten">Kittens</button>
+      <button class="filter-btn" data-filter="available">Available</button>
+    </div>
+    <div id="grid" class="grid">
+      <!-- Cats will be loaded dynamically -->
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop" class="container section">
+    <h2 class="section-title">Featured Cats</h2>
+    <div id="grid" class="grid">
+      <!-- Cards are injected by JS from the product list below if JS enabled; 
+           also include basic HTML for no-JS fallback -->
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1161703245/photo/maine-coon-cat.jpg?s=612x612&w=0&k=20&c=kY3eLAUjAUYkVyNqQXsmX3i8QcmmfZ5hmnzWKpYfPro=" alt="British Shorthair cat sitting on a couch" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Legenda</h3>
+          <p class="muted">Calm • Affectionate • Plush coat</p>
+          <div class="price-row">
+            <span class="price">$700</span>
+            <button class="btn add" data-id="bsh-700">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1056321814/photo/portrait-of-maine-coon-in-front-of-black-background.jpg?s=612x612&w=0&k=20&c=hFk_Y-OLiXo79zRcjDK7D_Si3olz1ig40rlt_RDWhqI=" alt="Ragdoll cat lounging by the window" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Octavia</h3>
+          <p class="muted">Gentle • Blue eyes • Family friendly</p>
+          <div class="price-row">
+            <span class="price">$850</span>
+            <button class="btn add" data-id="rag-850">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1218400971/photo/maine-coon-cat-looking-at-the-sky.jpg?s=612x612&w=0&k=20&c=iFnse60-_bqDXY2iot8OH42f61zvskBbJehjsJVJZrg=" alt="Maine Coon cat looking majestic" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Elara</h3>
+          <p class="muted">Playful • Big floof • Intelligent</p>
+          <div class="price-row">
+            <span class="price">$950</span>
+            <button class="btn add" data-id="mco-950">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="img-wrap">
+          <img src="https://media.gettyimages.com/id/1142056522/photo/white-maine-coon-cat-seats-on-grass.jpg?s=612x612&w=0&k=20&c=YrPO_tTyUSiHfNIz7-JrojNQ2QIcndRVEJe3EEsZcyA=" alt="Scottish Fold kitten with folded ears" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Lulu</h3>
+          <p class="muted">Curious • Folded ears • Sweet</p>
+          <div class="price-row">
+            <span class="price">$880</span>
+            <button class="btn add" data-id="scf-880">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- Adoption Process -->
+  <!-- <section id="adoption" class="container section alt">
+    <h2 class="section-title">Adoption Process</h2>
+    <div class="process-steps">
+      <div class="step reveal">
+        <div class="step-number">1</div>
+        <h3>Application</h3>
+        <p>Fill out our adoption application form</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-number">2</div>
+        <h3>Approval</h3>
+        <p>We review and approve suitable homes</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-number">3</div>
+        <h3>Reservation</h3>
+        <p>Secure your kitten with a deposit</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-number">4</div>
+        <h3>Bring Home</h3>
+        <p>Take your new family member home</p>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Contact -->
+  <section id="contact" class="container section">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <span>+44 7877502995</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>usmanwajid543@gmail.com</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Barking & Dagenham, London. Uk</span>
+        </div>
+        <div class="social-links-large">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" class="social-icon fb">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="social-icon insta">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon tiktok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Send Message</h3>
+        <label>
+          Your Name
+          <input type="text" placeholder="Your Name" required>
+        </label>
+        <label>
+          Your Email
+          <input type="email" placeholder="Your Email" required>
+        </label>
+        <label>
+          Your Phone
+          <input type="tel" placeholder="Your Phone">
+        </label>
+        <label>
+          I'm interested in...
+          <select required>
+            <option value="">Select an option</option>
+            <option value="kitten">Maine Coon Kitten</option>
+            <option value="adult">Adult Maine Coon</option>
+            <option value="info">General Information</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+        <label>
+          Your Message
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </label>
+        <button type="submit">Send Message <i class="fas fa-paw"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Alina MC Cattery</h3>
+          <p>Breeding exceptional Maine Coon cats with love and care since 2015.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#cats">Our Cats</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Connect</h3>
+          <div class="footer-social">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Alina MC Cattery. All rights reserved. Made with ❤️ for cat lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
